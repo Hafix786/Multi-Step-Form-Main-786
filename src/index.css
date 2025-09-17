@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* src/App.css */
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('./assets/fonts/Ubuntu-Regular.ttf') format('truetype');
+  font-weight: 400; /* Regular weight */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Ubuntu Medium';
+  src: url('./assets/fonts/Ubuntu-Medium.ttf') format('truetype');
+  font-weight: 500; /* Medium weight */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Ubuntu Bold';
+  src: url('./assets/fonts/Ubuntu-Bold.ttf') format('truetype');
+  font-weight: 700; /* Bold weight */
+  font-style: normal;
+}
+
+.font-ubuntu{
+  font-family: 'Ubuntu', sans-serif;
+}
+
+.font-ubuntu-medium{
+  font-family: 'Ubuntu Medium', sans-serif;
+}
+.font-ubuntu-bold{
+  font-family: 'Ubuntu Bold', sans-serif;
+}
